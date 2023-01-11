@@ -2,9 +2,9 @@
 
 The debounce algorithm always looks at the current input (`dat`) reading and the previous 2 readings (`pDat` and `ppDat`). The sample period (default 5000 μs) is the update period for `startUs`.
 
-- When the debounced output is high level stable (`111`), the debounced output  is Set (`1`).
+- When the input readings are high level stable (`111`), the debounced output  is Set (`1`).
 
-- When the debounced output is low level stable (`000`), the debounced output  is Reset (`0`).
+- When the input readings are low level stable (`000`), the debounced output  is Reset (`0`).
 
 - For all other combinations, the debounced output doesn't change state (`Latched`).
 
